@@ -42,9 +42,11 @@
   "workbench.editor.useModal": "off",
   "workbench.iconTheme": "vscode-icons",
   "workbench.layoutControl.enabled": false,
+  "workbench.list.horizontalScrolling": true,
   "workbench.settings.editor": "json",
   "workbench.sideBar.location": "right",
   "workbench.startupEditor": "none",
+  "workbench.tree.indent": 4,
   "aws.telemetry": false,
   "aws.cloudformation.telemetry.enabled": false,
   "aws.resources.enabledResources": [
