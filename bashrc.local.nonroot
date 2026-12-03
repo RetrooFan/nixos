@@ -15,8 +15,8 @@
 
 [ -z "$PS1" ] && return
 
-HISTSIZE=20000
-HISTFILESIZE=20000
+HISTSIZE=1000000
+HISTFILESIZE=1000000
 HISTCONTROL=ignoreboth
 
 shopt -s histappend
