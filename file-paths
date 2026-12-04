@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC2034
 
-script_file="$(basename "${BASH_SOURCE[1]}")"
 source_dir="$(dirname "${BASH_SOURCE[0]}")"
+script_file="$(basename "${BASH_SOURCE[1]}")"
 user_level=false;
 [ "$source_dir" == "/etc" ] || [ "${script_file}" == "copy-config-to-system" ] || user_level=true
 
