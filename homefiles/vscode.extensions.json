@@ -286,29 +286,32 @@
     }
   },
   {
-    "identifier": {
-      "id": "timonwong.shellcheck",
-      "uuid": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6"
-    },
-    "version": "0.48.4",
+    "identifier": { "id": "timonwong.shellcheck" },
+    "version": "0.48.5",
     "location": {
       "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.4-linux-x64",
+      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.5-linux-x64",
+      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.5-linux-x64",
+      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.5-linux-x64",
       "scheme": "file"
     },
-    "relativeLocation": "timonwong.shellcheck-0.48.4-linux-x64",
+    "relativeLocation": "timonwong.shellcheck-0.48.5-linux-x64",
     "metadata": {
-      "installedTimestamp": 1795209352025,
+      "isApplicationScoped": false,
+      "isMachineScoped": false,
+      "isBuiltin": false,
+      "installedTimestamp": 1796393867215,
       "pinned": false,
       "source": "gallery",
       "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
       "publisherId": "04757770-dd50-443e-aae4-e1c7cf9c24f5",
       "publisherDisplayName": "Timon Wong",
       "targetPlatform": "linux-x64",
-      "updated": false,
+      "updated": true,
       "private": false,
       "isPreReleaseVersion": false,
-      "hasPreReleaseVersion": false
+      "hasPreReleaseVersion": false,
+      "preRelease": false
     }
   },
   {
