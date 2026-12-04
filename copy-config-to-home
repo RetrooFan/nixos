@@ -4,7 +4,8 @@ set -euo pipefail
 [ -f "$REPO_DIR/file-paths" ]
 
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-user_level=true; [ "$script_dir" == "$REPO_DIR" ] || user_level=false
+user_level=true;
+[ "$script_dir" == "$REPO_DIR" ] || user_level=false
 
 if $user_level; then
   # shellcheck disable=SC1091

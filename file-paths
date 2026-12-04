@@ -3,7 +3,8 @@
 
 script_file="$(basename "${BASH_SOURCE[1]}")"
 source_dir="$(dirname "${BASH_SOURCE[0]}")"
-user_level=false; [ "$source_dir" == "/etc" ] || [ "${script_file}" == "copy-config-to-system" ] || user_level=true
+user_level=false;
+[ "$source_dir" == "/etc" ] || [ "${script_file}" == "copy-config-to-system" ] || user_level=true
 
 if $user_level; then
   SYSTEM_HOME_DIR="$REPO_DIR"
