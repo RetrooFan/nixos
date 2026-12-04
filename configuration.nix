@@ -8,24 +8,24 @@
     etc = {
       "k3s-manifests/traefik-dashboard-config.yaml".text = builtins.readFile ./traefik-dashboard-config.yaml;
 
-      "scripts/compare-and-copy-files" = {
-        text = builtins.readFile ./scripts/compare-and-copy-files;
+      "scripts/check-for-home-files" = {
+        text = builtins.readFile ./scripts/check-for-home-files;
         mode = "0555";
       };
-      "scripts/compare-files-dialog" = {
-        text = builtins.readFile ./scripts/compare-files-dialog;
+      "scripts/compare-and-copy-files" = {
+        text = builtins.readFile ./scripts/compare-and-copy-files;
         mode = "0555";
       };
       "scripts/compare-files" = {
         text = builtins.readFile ./scripts/compare-files;
         mode = "0555";
       };
-      "scripts/git-pull" = {
-        text = builtins.readFile ./scripts/git-pull;
+      "scripts/compare-files-dialog" = {
+        text = builtins.readFile ./scripts/compare-files-dialog;
         mode = "0555";
       };
-      "scripts/check-for-home-files" = {
-        text = builtins.readFile ./scripts/check-for-home-files;
+      "scripts/git-pull" = {
+        text = builtins.readFile ./scripts/git-pull;
         mode = "0555";
       };
 
@@ -39,8 +39,8 @@
 
       "homefiles/gitconfig".text =               builtins.readFile ./homefiles/gitconfig;
       "homefiles/tmux.conf".text =               builtins.readFile ./homefiles/tmux.conf;
-      "homefiles/alacritty.toml".text =          builtins.readFile ./homefiles/alacritty.toml;
       "homefiles/inputrc".text =                 builtins.readFile ./homefiles/inputrc;
+      "homefiles/alacritty.toml".text =          builtins.readFile ./homefiles/alacritty.toml;
       "homefiles/lazygit.yml".text =             builtins.readFile ./homefiles/lazygit.yml;
       "homefiles/micro.bindings.json".text =     builtins.readFile ./homefiles/micro.bindings.json;
       "homefiles/micro.settings.json".text =     builtins.readFile ./homefiles/micro.settings.json;
