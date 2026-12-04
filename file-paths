@@ -61,11 +61,11 @@ SYSTEM_ROOT_PATHS=(
 # ------------------------------------------------
 
 mkdir -p ~/.config/alacritty/
-mkdir -p ~/.config/Code/User/
 mkdir -p ~/.config/lazygit/
 mkdir -p ~/.config/micro/
 mkdir -p ~/.config/sublime-text/Packages/User/
 mkdir -p ~/.vscode/extensions/
+mkdir -p ~/.config/Code/User/
 
 HOME_SCRIPT_INDEXES=(false false false false false false false false false false false)
 
@@ -114,9 +114,9 @@ HOME_PATHS=(
 # ------------------------------------------------
 
 if $user_level; then
-  mkdir -p ~/.config/htop/
   mkdir -p ~/.scripts/
   mkdir -p ~/.sources/
+  mkdir -p ~/.config/htop/
 
   REPO_HOME_PATHS[1]="$REPO_DIR/tmux.conf"
   SYSTEM_HOME_PATHS[1]="$SYSTEM_HOME_DIR/tmux.conf"
