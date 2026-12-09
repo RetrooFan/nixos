@@ -71,7 +71,7 @@
     registry.latest.flake = inputs.nixpkgs-unstable; # Żeby w terminalu było dostępne 'nix search latest <paczka>'
     registry.stable.flake = inputs.nixpkgs; # Żeby w terminalu było dostępne 'nix search stable <paczka>'
     registry.nixos-22_11.flake = inputs.nixpkgs-22_11; # Żeby w terminalu było dostępne 'nix search nixos-22_11 <paczka>'
-    settings.experimental-features = [ "nix-command" "flakes" ]; # Włączenie obsługi Flakes również w nowym systemie
+    settings.experimental-features = [ "nix-command" "flakes" ]; # Włączenie obsługi Flakes
   };
 
   nixpkgs.overlays = [
