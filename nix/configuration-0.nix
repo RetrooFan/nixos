@@ -6,48 +6,48 @@
 
   environment = {
     etc = {
-      "k3s-manifests/traefik-dashboard-config.yaml".text = builtins.readFile ./traefik-dashboard-config.yaml;
+      "k3s-manifests/traefik-dashboard-config.yaml".text = builtins.readFile ../traefik-dashboard-config.yaml;
 
       "scripts/check-for-home-files" = {
-        text = builtins.readFile ./scripts/check-for-home-files;
+        text = builtins.readFile ../scripts/check-for-home-files;
         mode = "0555";
       };
       "scripts/compare-and-copy-files" = {
-        text = builtins.readFile ./scripts/compare-and-copy-files;
+        text = builtins.readFile ../scripts/compare-and-copy-files;
         mode = "0555";
       };
       "scripts/compare-files" = {
-        text = builtins.readFile ./scripts/compare-files;
+        text = builtins.readFile ../scripts/compare-files;
         mode = "0555";
       };
       "scripts/compare-files-dialog" = {
-        text = builtins.readFile ./scripts/compare-files-dialog;
+        text = builtins.readFile ../scripts/compare-files-dialog;
         mode = "0555";
       };
       "scripts/git-pull" = {
-        text = builtins.readFile ./scripts/git-pull;
+        text = builtins.readFile ../scripts/git-pull;
         mode = "0555";
       };
 
-      "sources/set-exit-action".text =           builtins.readFile ./sources/set-exit-action;
-      "sources/set-histfile".text =              builtins.readFile ./sources/set-histfile;
-      "sources/set-prompt".text =                builtins.readFile ./sources/set-prompt;
-      "bashrc.local".text =                      builtins.readFile ./bashrc.local;
-      "file-paths".text =                        builtins.readFile ./file-paths;
-      "htoprc".text =                            builtins.readFile ./htoprc;
-      "tmux.conf".text =                         builtins.readFile ./tmux.conf;
+      "sources/set-exit-action".text =           builtins.readFile ../sources/set-exit-action;
+      "sources/set-histfile".text =              builtins.readFile ../sources/set-histfile;
+      "sources/set-prompt".text =                builtins.readFile ../sources/set-prompt;
+      "bashrc.local".text =                      builtins.readFile ../bashrc.local;
+      "file-paths".text =                        builtins.readFile ../file-paths;
+      "htoprc".text =                            builtins.readFile ../htoprc;
+      "tmux.conf".text =                         builtins.readFile ../tmux.conf;
 
-      "homefiles/gitconfig".text =               builtins.readFile ./homefiles/gitconfig;
-      "homefiles/tmux.conf".text =               builtins.readFile ./homefiles/tmux.conf;
-      "homefiles/inputrc".text =                 builtins.readFile ./homefiles/inputrc;
-      "homefiles/alacritty.toml".text =          builtins.readFile ./homefiles/alacritty.toml;
-      "homefiles/lazygit.yml".text =             builtins.readFile ./homefiles/lazygit.yml;
-      "homefiles/micro.bindings.json".text =     builtins.readFile ./homefiles/micro.bindings.json;
-      "homefiles/micro.settings.json".text =     builtins.readFile ./homefiles/micro.settings.json;
-      "homefiles/sublime.json".text =            builtins.readFile ./homefiles/sublime.json;
-      "homefiles/vscode.extensions.json".text =  builtins.readFile ./homefiles/vscode.extensions.json;
-      "homefiles/vscode.keybindings.json".text = builtins.readFile ./homefiles/vscode.keybindings.json;
-      "homefiles/vscode.settings.json".text =    builtins.readFile ./homefiles/vscode.settings.json;
+      "homefiles/gitconfig".text =               builtins.readFile ../homefiles/gitconfig;
+      "homefiles/tmux.conf".text =               builtins.readFile ../homefiles/tmux.conf;
+      "homefiles/inputrc".text =                 builtins.readFile ../homefiles/inputrc;
+      "homefiles/alacritty.toml".text =          builtins.readFile ../homefiles/alacritty.toml;
+      "homefiles/lazygit.yml".text =             builtins.readFile ../homefiles/lazygit.yml;
+      "homefiles/micro.bindings.json".text =     builtins.readFile ../homefiles/micro.bindings.json;
+      "homefiles/micro.settings.json".text =     builtins.readFile ../homefiles/micro.settings.json;
+      "homefiles/sublime.json".text =            builtins.readFile ../homefiles/sublime.json;
+      "homefiles/vscode.extensions.json".text =  builtins.readFile ../homefiles/vscode.extensions.json;
+      "homefiles/vscode.keybindings.json".text = builtins.readFile ../homefiles/vscode.keybindings.json;
+      "homefiles/vscode.settings.json".text =    builtins.readFile ../homefiles/vscode.settings.json;
     };
 
     interactiveShellInit = ''
@@ -96,7 +96,7 @@
   programs = {
     nano = {
       enable = false;
-      nanorc = builtins.readFile ./nanorc;
+      nanorc = builtins.readFile ../nanorc;
     };
 
     ssh.startAgent = true;

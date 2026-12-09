@@ -13,9 +13,9 @@
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w configuration.nix
 
       modules = [
-        ./hardware-configuration.nix
-        ./configuration.nix
-        ./apps.nix
+        ./nix/hardware-configuration-0.nix
+        ./nix/configuration-0.nix
+        ./nix/apps.nix
       ];
     };
   };
