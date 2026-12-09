@@ -9,7 +9,7 @@
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {
-    nixosConfigurations.Oracle-VPS = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.Oracle-VPS-0 = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w configuration.nix
 

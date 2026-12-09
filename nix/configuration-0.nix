@@ -62,7 +62,7 @@
 
   networking = {
     firewall.enable = false;
-    hostName = "Oracle-VPS";
+    hostName = "Oracle-VPS-0";
     networkmanager.enable = true;
     useDHCP = lib.mkDefault true; # Kluczowe dla chmury: upewnia się, że DHCP zadziała niezależnie od NM
   };
