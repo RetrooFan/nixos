@@ -13,6 +13,6 @@
     latest.tcpdump
     latest.tmux
 
-    (pkgs.writeShellScriptBin "copy-config-to-home" (builtins.readFile ./copy-config-to-home))
+    (pkgs.writeShellScriptBin "copy-config-to-home" (builtins.readFile ../copy-config-to-home))
   ];
 }
