@@ -19,5 +19,16 @@
         ./nix/apps.nix
       ];
     };
+
+    nixosConfigurations.Oracle-VPS-1 = nixpkgs.lib.nixosSystem {
+      system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
+      specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w configuration.nix
+
+      modules = [
+        "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
+        ./nix/configuration-1.nix
+        ./nix/apps.nix
+      ];
+    };
   };
 }
