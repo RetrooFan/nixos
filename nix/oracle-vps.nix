@@ -1,5 +1,5 @@
 { lib, inputs, ... }: {
-  networking.hostName = "Oracle-VPS-0";
+  networking.hostName = "oracle-vps";
 
   boot.loader = {
     efi.canTouchEfiVariables = true;
