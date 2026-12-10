@@ -15,7 +15,7 @@
 
       modules = [
         ./nix/hardware-configuration-0.nix
-        ./nix/configuration-common.nix
+        ./nix/common.nix
         ./nix/configuration-0.nix
         ./nix/apps.nix
       ];
@@ -27,7 +27,7 @@
 
       modules = [
         "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
-        ./nix/configuration-common.nix
+        ./nix/common.nix
         ./nix/nixos-vps-dev.nix
         ./nix/apps.nix
       ];
@@ -39,7 +39,7 @@
 
       modules = [
         "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
-        ./nix/configuration-common.nix
+        ./nix/common.nix
         ./nix/nixos-vps-prod.nix
         ./nix/apps.nix
       ];
