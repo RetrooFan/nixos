@@ -95,6 +95,7 @@
   services = {
     openssh = {
       enable = true;
+
       settings = {
         PasswordAuthentication = false;
         PermitRootLogin = "no";
@@ -114,6 +115,7 @@
       mkdir -p /var/lib/rancher/k3s/server/manifests
       cp /etc/k3s-manifests/traefik-dashboard-config.yaml /var/lib/rancher/k3s/server/manifests/traefik-dashboard-config.yaml
     '';
+
     wantedBy = lib.mkForce [];
   };
 
