@@ -11,7 +11,7 @@
   outputs = { self, nixpkgs, ... }@inputs: {
     nixosConfigurations.Oracle-VPS-0 = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
-      specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w configuration.nix
+      specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
       modules = [
         ./nix/hardware-configuration-0.nix
@@ -23,7 +23,7 @@
 
     nixosConfigurations.nixos-vps-dev = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
-      specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w configuration.nix
+      specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
       modules = [
         "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
