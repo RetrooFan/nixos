@@ -14,7 +14,7 @@
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
       modules = [
-        ./nix/hardware-configuration-0.nix
+        ./nix/oracle-vps-hw.nix
         ./nix/common.nix
         ./nix/oracle-vps.nix
         ./nix/apps.nix
