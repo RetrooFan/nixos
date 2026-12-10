@@ -68,8 +68,8 @@ if [ "$(whoami)" == "$REPO_USER" ]; then
   done
 else
   for ((i = 0; i < ${#HOME_PATHS[@]}; i++)); do
-    [ ! -f "${HOME_PATHS[$i]}" ] && cp "${HOME_PATHS[$i]}.etc" "${HOME_PATHS[$i]}"
-    [ -f "${HOME_PATHS[$i]}" ]   && chmod ug+w                 "${HOME_PATHS[$i]}"
+    [[ -f "${HOME_PATHS[$i]}.etc" && ! -f "${HOME_PATHS[$i]}" ]] && cp "${HOME_PATHS[$i]}.etc" "${HOME_PATHS[$i]}"
+    [ -f "${HOME_PATHS[$i]}" ]                                   && chmod ug+w                 "${HOME_PATHS[$i]}"
   done
 fi
 
