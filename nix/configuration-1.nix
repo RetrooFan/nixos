@@ -60,6 +60,7 @@
   nix = {
     registry.latest.flake          = inputs.nixpkgs-unstable;    # Żeby w terminalu było dostępne 'nix search latest <paczka>'
     registry.stable.flake          = inputs.nixpkgs;             # Żeby w terminalu było dostępne 'nix search stable <paczka>'
+    registry.nixos-26_05.flake     = inputs.nixpkgs-26_05;       # Żeby w terminalu było dostępne 'nix search nixos-26_05 <paczka>'
     registry.nixos-22_11.flake     = inputs.nixpkgs-22_11;       # Żeby w terminalu było dostępne 'nix search nixos-22_11 <paczka>'
     settings.experimental-features = [ "nix-command" "flakes" ]; # Włączenie obsługi Flakes
   };
@@ -71,6 +72,10 @@
       };
 
       stable = import inputs.nixpkgs.outPath {            # Żeby w 'apps.nix' można było używać 'stable.<paczka>'
+        system = final.stdenv.hostPlatform.system;
+      };
+
+      nixos-26_05 = import inputs.nixpkgs-26_05.outPath { # Żeby w 'apps.nix' można było używać 'nixos-26_05.<paczka>'
         system = final.stdenv.hostPlatform.system;
       };
 
