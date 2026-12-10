@@ -15,6 +15,7 @@
 
       modules = [
         ./nix/hardware-configuration-0.nix
+        ./nix/configuration-common.nix
         ./nix/configuration-0.nix
         ./nix/apps.nix
       ];
@@ -26,6 +27,7 @@
 
       modules = [
         "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
+        ./nix/configuration-common.nix
         ./nix/configuration-1.nix
         ./nix/apps.nix
       ];
