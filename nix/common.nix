@@ -95,6 +95,7 @@
   services = {
     openssh = {
       enable = true;
+      ports = [ 55627 ];
 
       settings = {
         PasswordAuthentication = false;
