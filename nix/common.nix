@@ -1,4 +1,15 @@
 { lib, inputs, ... }: {
+  boot = {
+    kernel.sysctl = {
+      "vm.swappiness" = 180;
+      "vm.watermark_boost_factor" = 0;
+      "vm.watermark_scale_factor" = 200;
+      "vm.page-cluster" = 0;
+    };
+
+    zswap.enable = false;
+  };
+
   environment = {
     etc = {
       "k3s-manifests/traefik-dashboard-config.yaml".text = builtins.readFile ../traefik-dashboard-config.yaml;
@@ -109,7 +120,17 @@
     };
   };
 
+  swapDevices = [
+    {
+      device = "/var/lib/swapfile";
+      size = 6 * 1024;
+      priority = 10;
+    }
+  ];
+
   system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
+
+  systemd.oomd.enable = true;
 
   systemd.services.k3s = {
     preStart = ''
@@ -132,5 +153,12 @@
         "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDIQlxYmv7CyUcZlHVIgiZrby/4g8+cDqtB1dMhhn9Co2/PlLyo1et4HhdEMEOS5G/9GT9sW1LDQbOI0Vpp3GtAOlDLyPrr/V7rP3WwGvs7JcS49cjs+/nfkyoUpJXz6J39bxpMDxhMb4krqPvOLFlxq6gmwMjREDaUen9wGi/0W+FLCK1a908n5sLx5BoE4TSBoqgOiu71TMRC5Cs40i7rHDFF16UL09XHRoA5sXrvwH949yKGfC2ThSsOXJ/6GPUFysAbY4e8zScHKAELFJQOgMiT6yE2N8SP3TU8BM2Q4Dms80VlSQKzVNtm2JcxQ8HWBth59+C6P0fwQYIoSYVH ThinkPadT460p"
       ];
     };
+  };
+
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryPercent = 100;
+    priority = 100;
   };
 }
