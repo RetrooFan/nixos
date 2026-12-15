@@ -3,7 +3,7 @@
     kernel.sysctl = {
       "vm.swappiness" = 180;
       "vm.watermark_boost_factor" = 0;
-      "vm.watermark_scale_factor" = 200;
+      "vm.watermark_scale_factor" = 200; # 2%
       "vm.page-cluster" = 0;
     };
 
@@ -123,7 +123,7 @@
   swapDevices = [
     {
       device = "/var/lib/swapfile";
-      size = 6 * 1024;
+      size = 6 * 1024; # 6GiB
       priority = 10;
     }
   ];
