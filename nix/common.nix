@@ -118,6 +118,10 @@
         PermitRootLogin = "no";
       };
     };
+
+    udev.extraRules = ''
+      ACTION=="change", KERNEL=="zram0", ATTR{initstate}=="1", ATTR{mem_limit}="3G"
+    '';
   };
 
   swapDevices = [
