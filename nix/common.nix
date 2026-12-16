@@ -104,7 +104,13 @@
   security.sudo.wheelNeedsPassword = false;
 
   services = {
-    earlyoom.enable = true;
+    earlyoom = {
+      enable = true;
+
+      extraArgs = [
+        "--avoid" "^(systemd|sshd|dbus)"
+      ];
+    };
 
     k3s = {
       enable = true;
