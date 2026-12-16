@@ -104,6 +104,11 @@
   security.sudo.wheelNeedsPassword = false;
 
   services = {
+    k3s = {
+      enable = true;
+      role = "server";
+    };
+
     openssh = {
       enable = true;
       ports = [ 55627 ];
@@ -112,11 +117,6 @@
         PasswordAuthentication = false;
         PermitRootLogin = "no";
       };
-    };
-
-    k3s = {
-      enable = true;
-      role = "server";
     };
   };
 
