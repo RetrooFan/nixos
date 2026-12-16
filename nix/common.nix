@@ -104,6 +104,8 @@
   security.sudo.wheelNeedsPassword = false;
 
   services = {
+    earlyoom.enable = true;
+
     k3s = {
       enable = true;
       role = "server";
