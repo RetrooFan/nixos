@@ -157,7 +157,7 @@
     enable = true;
     algorithm = "zstd";
     memoryPercent = 110;
-    memoryMax = 6 * 1024 * 1024 * 1024; # 6GiB
+    memoryMax = 4 * 1024 * 1024 * 1024; # 6GiB
     priority = 100;
   };
 }
