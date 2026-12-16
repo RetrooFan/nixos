@@ -118,10 +118,6 @@
         PermitRootLogin = "no";
       };
     };
-
-    udev.extraRules = ''
-      ACTION=="change", KERNEL=="zram0", ATTR{initstate}=="1", ATTR{mem_limit}="3G"
-    '';
   };
 
   swapDevices = [
@@ -133,8 +129,6 @@
   ];
 
   system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
-
-  systemd.oomd.enable = true;
 
   systemd.services.k3s = {
     preStart = ''
