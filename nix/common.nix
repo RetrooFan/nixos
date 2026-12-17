@@ -107,6 +107,7 @@
     earlyoom = {
       enable = true;
       freeSwapThreshold = 100;
+      freeSwapKillThreshold = 100;
 
       extraArgs = [
         "--avoid" "^(systemd|sshd|dbus)"
