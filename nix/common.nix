@@ -110,6 +110,7 @@
       freeSwapKillThreshold = 100;
 
       extraArgs = [
+        "-M" "131072"
         "--avoid" "^(systemd|sshd|dbus)"
       ];
     };
