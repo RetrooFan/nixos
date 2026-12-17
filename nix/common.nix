@@ -109,7 +109,7 @@
 
       extraArgs = [
         "-M" "32768"
-        "--avoid" "^(systemd|sshd|dbus|bash|\\(sd-pam\\)"
+        "--avoid" "^(systemd|sshd|dbus|bash|\\(sd-pam\\))"
       ];
     };
 
