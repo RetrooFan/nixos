@@ -1,9 +1,9 @@
 { lib, inputs, ... }: {
   boot = {
     kernel.sysctl = {
+      "vm.min_free_kbytes" = 131072;
       "vm.page-cluster" = 0;
       "vm.swappiness" = 180;
-      "vm.watermark_boost_factor" = 0;
       "vm.watermark_scale_factor" = 200; # 2%
     };
 
@@ -106,6 +106,7 @@
   services = {
     earlyoom = {
       enable = true;
+      freeSwapThreshold = 100;
 
       extraArgs = [
         "--avoid" "^(systemd|sshd|dbus)"
@@ -127,14 +128,6 @@
       };
     };
   };
-
-  swapDevices = [
-    {
-      device = "/var/lib/swapfile";
-      size = 6 * 1024; # 6GiB
-      priority = 10;
-    }
-  ];
 
   system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
 
@@ -164,8 +157,8 @@
   zramSwap = {
     enable = true;
     algorithm = "zstd";
-    memoryPercent = 110;
-    memoryMax = 4 * 1024 * 1024 * 1024; # 6GiB
+    memoryPercent = 250;
+    memoryMax = 12 * 1024 * 1024 * 1024; # 12GiB
     priority = 100;
   };
 }
