@@ -1,10 +1,8 @@
 { lib, inputs, ... }: {
   boot = {
     kernel.sysctl = {
-      "vm.min_free_kbytes" = 131072;
       "vm.page-cluster" = 0;
       "vm.swappiness" = 180;
-      "vm.watermark_scale_factor" = 200; # 2%
     };
 
     zswap.enable = false;
@@ -110,7 +108,7 @@
       freeSwapKillThreshold = 100;
 
       extraArgs = [
-        "-M" "131072"
+        "-M" "32768"
         "--avoid" "^(systemd|sshd|dbus)"
       ];
     };
