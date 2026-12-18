@@ -286,22 +286,21 @@
     }
   },
   {
-    "identifier": {
-      "id": "timonwong.shellcheck",
-      "uuid": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6"
-    },
-    "version": "0.48.6",
+    "identifier": { "id": "timonwong.shellcheck" },
+    "version": "0.48.7",
     "location": {
       "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.6-linux-x64",
+      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
+      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
+      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
       "scheme": "file"
     },
-    "relativeLocation": "timonwong.shellcheck-0.48.6-linux-x64",
+    "relativeLocation": "timonwong.shellcheck-0.48.7-linux-x64",
     "metadata": {
       "isApplicationScoped": false,
       "isMachineScoped": false,
       "isBuiltin": false,
-      "installedTimestamp": 1797369702197,
+      "installedTimestamp": 1797613578679,
       "pinned": false,
       "source": "gallery",
       "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
@@ -394,12 +393,13 @@
     }
   },
   {
-    "identifier": { "id": "bbenoist.nix" },
+    "identifier": {
+      "id": "bbenoist.nix",
+      "uuid": "5b21bd54-5258-4a3e-887f-193d9bb5f063"
+    },
     "version": "1.0.1",
     "location": {
       "$mid": 1,
-      "fsPath": "/home/kristof/.vscode/extensions/bbenoist.nix-1.0.1",
-      "external": "file:///home/kristof/.vscode/extensions/bbenoist.nix-1.0.1",
       "path": "/home/kristof/.vscode/extensions/bbenoist.nix-1.0.1",
       "scheme": "file"
     },
