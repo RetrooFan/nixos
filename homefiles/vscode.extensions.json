@@ -287,20 +287,20 @@
   },
   {
     "identifier": { "id": "timonwong.shellcheck" },
-    "version": "0.48.7",
+    "version": "0.48.8",
     "location": {
       "$mid": 1,
-      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
-      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
-      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.7-linux-x64",
+      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
       "scheme": "file"
     },
-    "relativeLocation": "timonwong.shellcheck-0.48.7-linux-x64",
+    "relativeLocation": "timonwong.shellcheck-0.48.8-linux-x64",
     "metadata": {
       "isApplicationScoped": false,
       "isMachineScoped": false,
       "isBuiltin": false,
-      "installedTimestamp": 1797613578679,
+      "installedTimestamp": 1797811870114,
       "pinned": false,
       "source": "gallery",
       "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
