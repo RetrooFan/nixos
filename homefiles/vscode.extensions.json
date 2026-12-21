@@ -286,35 +286,6 @@
     }
   },
   {
-    "identifier": { "id": "timonwong.shellcheck" },
-    "version": "0.48.8",
-    "location": {
-      "$mid": 1,
-      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
-      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
-      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
-      "scheme": "file"
-    },
-    "relativeLocation": "timonwong.shellcheck-0.48.8-linux-x64",
-    "metadata": {
-      "isApplicationScoped": false,
-      "isMachineScoped": false,
-      "isBuiltin": false,
-      "installedTimestamp": 1797811870114,
-      "pinned": false,
-      "source": "gallery",
-      "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
-      "publisherId": "04757770-dd50-443e-aae4-e1c7cf9c24f5",
-      "publisherDisplayName": "Timon Wong",
-      "targetPlatform": "linux-x64",
-      "updated": true,
-      "private": false,
-      "isPreReleaseVersion": false,
-      "hasPreReleaseVersion": false,
-      "preRelease": false
-    }
-  },
-  {
     "identifier": {
       "id": "vscode-icons-team.vscode-icons",
       "uuid": "9ccc1dd7-7ec4-4a46-bd4f-7d7b8b9d322a"
@@ -416,6 +387,35 @@
       "private": false,
       "isPreReleaseVersion": false,
       "hasPreReleaseVersion": false
+    }
+  },
+  {
+    "identifier": { "id": "timonwong.shellcheck" },
+    "version": "0.48.8",
+    "location": {
+      "$mid": 1,
+      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "scheme": "file"
+    },
+    "relativeLocation": "timonwong.shellcheck-0.48.8-linux-x64",
+    "metadata": {
+      "isApplicationScoped": false,
+      "isMachineScoped": false,
+      "isBuiltin": false,
+      "installedTimestamp": 1797811870114,
+      "pinned": false,
+      "source": "gallery",
+      "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
+      "publisherId": "04757770-dd50-443e-aae4-e1c7cf9c24f5",
+      "publisherDisplayName": "Timon Wong",
+      "targetPlatform": "linux-x64",
+      "updated": true,
+      "private": false,
+      "isPreReleaseVersion": false,
+      "hasPreReleaseVersion": false,
+      "preRelease": false
     }
   }
 ]
