@@ -27,6 +27,32 @@
   },
   {
     "identifier": {
+      "id": "bbenoist.nix",
+      "uuid": "5b21bd54-5258-4a3e-887f-193d9bb5f063"
+    },
+    "version": "1.0.1",
+    "location": {
+      "$mid": 1,
+      "path": "/home/kristof/.vscode/extensions/bbenoist.nix-1.0.1",
+      "scheme": "file"
+    },
+    "relativeLocation": "bbenoist.nix-1.0.1",
+    "metadata": {
+      "installedTimestamp": 1797375183054,
+      "pinned": false,
+      "source": "gallery",
+      "id": "5b21bd54-5258-4a3e-887f-193d9bb5f063",
+      "publisherId": "787ce942-60d4-48d6-b14e-25bdc72bd145",
+      "publisherDisplayName": "Baptist BENOIST",
+      "targetPlatform": "undefined",
+      "updated": false,
+      "private": false,
+      "isPreReleaseVersion": false,
+      "hasPreReleaseVersion": false
+    }
+  },
+  {
+    "identifier": {
       "id": "dbaeumer.vscode-eslint",
       "uuid": "583b2b34-2c1e-4634-8c0b-0b82e283ea3a"
     },
@@ -261,6 +287,36 @@
   },
   {
     "identifier": {
+      "id": "timonwong.shellcheck",
+      "uuid": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6"
+    },
+    "version": "0.48.8",
+    "location": {
+      "$mid": 1,
+      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
+      "scheme": "file"
+    },
+    "relativeLocation": "timonwong.shellcheck-0.48.8-linux-x64",
+    "metadata": {
+      "isApplicationScoped": false,
+      "isMachineScoped": false,
+      "isBuiltin": false,
+      "installedTimestamp": 1797811870114,
+      "pinned": false,
+      "source": "gallery",
+      "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
+      "publisherId": "04757770-dd50-443e-aae4-e1c7cf9c24f5",
+      "publisherDisplayName": "Timon Wong",
+      "targetPlatform": "linux-x64",
+      "updated": true,
+      "private": false,
+      "isPreReleaseVersion": false,
+      "hasPreReleaseVersion": false,
+      "preRelease": false
+    }
+  },
+  {
+    "identifier": {
       "id": "vscode-icons-team.vscode-icons",
       "uuid": "9ccc1dd7-7ec4-4a46-bd4f-7d7b8b9d322a"
     },
@@ -335,62 +391,6 @@
       "private": false,
       "isPreReleaseVersion": false,
       "hasPreReleaseVersion": false
-    }
-  },
-  {
-    "identifier": {
-      "id": "bbenoist.nix",
-      "uuid": "5b21bd54-5258-4a3e-887f-193d9bb5f063"
-    },
-    "version": "1.0.1",
-    "location": {
-      "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/bbenoist.nix-1.0.1",
-      "scheme": "file"
-    },
-    "relativeLocation": "bbenoist.nix-1.0.1",
-    "metadata": {
-      "installedTimestamp": 1797375183054,
-      "pinned": false,
-      "source": "gallery",
-      "id": "5b21bd54-5258-4a3e-887f-193d9bb5f063",
-      "publisherId": "787ce942-60d4-48d6-b14e-25bdc72bd145",
-      "publisherDisplayName": "Baptist BENOIST",
-      "targetPlatform": "undefined",
-      "updated": false,
-      "private": false,
-      "isPreReleaseVersion": false,
-      "hasPreReleaseVersion": false
-    }
-  },
-  {
-    "identifier": {
-      "id": "timonwong.shellcheck",
-      "uuid": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6"
-    },
-    "version": "0.48.8",
-    "location": {
-      "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
-      "scheme": "file"
-    },
-    "relativeLocation": "timonwong.shellcheck-0.48.8-linux-x64",
-    "metadata": {
-      "isApplicationScoped": false,
-      "isMachineScoped": false,
-      "isBuiltin": false,
-      "installedTimestamp": 1797811870114,
-      "pinned": false,
-      "source": "gallery",
-      "id": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6",
-      "publisherId": "04757770-dd50-443e-aae4-e1c7cf9c24f5",
-      "publisherDisplayName": "Timon Wong",
-      "targetPlatform": "linux-x64",
-      "updated": true,
-      "private": false,
-      "isPreReleaseVersion": false,
-      "hasPreReleaseVersion": false,
-      "preRelease": false
     }
   }
 ]
