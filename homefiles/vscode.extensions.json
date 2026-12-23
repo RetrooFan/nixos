@@ -235,32 +235,6 @@
   },
   {
     "identifier": {
-      "id": "ms-vsliveshare.vsliveshare",
-      "uuid": "5a6dc0d5-dc02-4121-8e24-cad33a2ff0af"
-    },
-    "version": "1.1.122",
-    "location": {
-      "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/ms-vsliveshare.vsliveshare-1.1.122",
-      "scheme": "file"
-    },
-    "relativeLocation": "ms-vsliveshare.vsliveshare-1.1.122",
-    "metadata": {
-      "installedTimestamp": 1795212634146,
-      "pinned": false,
-      "source": "gallery",
-      "id": "5a6dc0d5-dc02-4121-8e24-cad33a2ff0af",
-      "publisherId": "74365139-d24d-4d0a-8377-c28643f7a216",
-      "publisherDisplayName": "Microsoft",
-      "targetPlatform": "undefined",
-      "updated": false,
-      "private": false,
-      "isPreReleaseVersion": false,
-      "hasPreReleaseVersion": false
-    }
-  },
-  {
-    "identifier": {
       "id": "redhat.vscode-yaml",
       "uuid": "2061917f-f76a-458a-8da9-f162de22b97e"
     },
