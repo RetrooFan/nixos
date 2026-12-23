@@ -4,16 +4,16 @@
       "id": "amazonwebservices.aws-toolkit-vscode",
       "uuid": "ac5787df-9b2d-441c-abf0-977d62bc66f0"
     },
-    "version": "4.20.0",
+    "version": "4.23.0",
     "location": {
       "$mid": 1,
-      "path": "/home/kristof/.vscode/extensions/amazonwebservices.aws-toolkit-vscode-4.20.0",
+      "path": "/home/kristof/.vscode/extensions/amazonwebservices.aws-toolkit-vscode-4.23.0",
       "scheme": "file"
     },
-    "relativeLocation": "amazonwebservices.aws-toolkit-vscode-4.20.0",
+    "relativeLocation": "amazonwebservices.aws-toolkit-vscode-4.23.0",
     "metadata": {
-      "installedTimestamp": 1795212683147,
-      "pinned": false,
+      "installedTimestamp": 1798042263426,
+      "pinned": true,
       "source": "gallery",
       "id": "ac5787df-9b2d-441c-abf0-977d62bc66f0",
       "publisherId": "e5177ad8-ec3b-4d49-aefd-3d3331129b54",
@@ -194,8 +194,8 @@
     },
     "relativeLocation": "ms-azuretools.vscode-containers-2.5.3",
     "metadata": {
-      "installedTimestamp": 1795212644085,
-      "pinned": false,
+      "installedTimestamp": 1798042466543,
+      "pinned": true,
       "source": "gallery",
       "id": "2cd1d691-3d69-4d2d-ae39-fda4bc4cfd3d",
       "publisherId": "52b787f2-79a9-4f32-99b4-393afe3005d3",
@@ -220,8 +220,8 @@
     },
     "relativeLocation": "ms-azuretools.vscode-docker-2.0.0",
     "metadata": {
-      "installedTimestamp": 1795212644079,
-      "pinned": false,
+      "installedTimestamp": 1798042493126,
+      "pinned": true,
       "source": "gallery",
       "id": "0479fc1c-3d67-49f9-b087-fb9069afe48f",
       "publisherId": "52b787f2-79a9-4f32-99b4-393afe3005d3",
@@ -364,12 +364,13 @@
     }
   },
   {
-    "identifier": { "id": "timonwong.shellcheck" },
+    "identifier": {
+      "id": "timonwong.shellcheck",
+      "uuid": "f95d8fff-f70a-4ae5-bb06-5c47ddbc8fc6"
+    },
     "version": "0.48.8",
     "location": {
       "$mid": 1,
-      "fsPath": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
-      "external": "file:///home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
       "path": "/home/kristof/.vscode/extensions/timonwong.shellcheck-0.48.8-linux-x64",
       "scheme": "file"
     },
