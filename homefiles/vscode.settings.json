@@ -54,13 +54,13 @@
     "AWS::EC2::RouteTable",
     "AWS::EC2::Subnet",
     "AWS::EC2::VPC",
-    "AWS::S3::Bucket"
+    "AWS::S3::Bucket",
   ],
   "[terraform]": {
-    "editor.defaultFormatter": "hashicorp.terraform"
+    "editor.defaultFormatter": "hashicorp.terraform",
   },
   "redhat.telemetry.enabled": false,
   "[terraform-vars]": {
-    "editor.defaultFormatter": "hashicorp.terraform"
-  }
+    "editor.defaultFormatter": "hashicorp.terraform",
+  },
 }
