@@ -1,5 +1,5 @@
 { lib, inputs, ... }: {
-  networking.hostName = "oracle-vps";
+  networking.hostName = "nixos-vps-old";
 
   boot.loader = {
     efi.canTouchEfiVariables = true;
