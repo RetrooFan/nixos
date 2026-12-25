@@ -4,8 +4,6 @@
       "vm.page-cluster" = 0;
       "vm.swappiness" = 180;
     };
-
-    zswap.enable = false;
   };
 
   environment = {
@@ -162,8 +160,7 @@
   zramSwap = {
     enable = true;
     algorithm = "zstd";
-    memoryPercent = 250;
-    memoryMax = 12 * 1024 * 1024 * 1024; # 12GiB
-    priority = 100;
+    memoryPercent = 100;
+    memoryMax = 4608 * 1024 * 1024; # 4.5GiB
   };
 }
