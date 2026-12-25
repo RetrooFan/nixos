@@ -21,14 +21,14 @@
       ];
     };
 
-    nixosConfigurations.nixos-vps-dev = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.nixos-vps-staging = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
       modules = [
         "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
         ./nix/common.nix
-        ./nix/nixos-vps-dev.nix
+        ./nix/nixos-vps-staging.nix
         ./nix/apps.nix
       ];
     };
