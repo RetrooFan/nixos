@@ -99,11 +99,6 @@
     k3s = {
       enable = true;
       role = "server";
-
-      extraFlags = [
-        "--kube-apiserver-arg=service-account-issuer=https://oidc.retroofan.dedyn.io"
-        "--kube-apiserver-arg=anonymous-auth=true"
-      ];
     };
 
     openssh = {
