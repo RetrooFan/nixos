@@ -1,4 +1,4 @@
-{ lib, inputs, ... }: {
+{ ... }: {
   imports = [
     ./nixos-vps-old-hw.nix
     ./common.nix

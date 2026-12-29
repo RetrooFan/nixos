@@ -1,4 +1,4 @@
-{ lib, inputs, ... }: {
+{ modulesPath, ... }: {
   imports = [
     "${modulesPath}/virtualisation/oci-common.nix"
     ./common.nix
