@@ -1,4 +1,6 @@
 { lib, inputs, ... }: {
+  imports = [ ./apps.nix ];
+
   boot = {
     kernel.sysctl = {
       "vm.page-cluster" = 0;

@@ -13,36 +13,21 @@
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
-      modules = [
-        ./nix/nixos-vps-old-hw.nix
-        ./nix/common.nix
-        ./nix/nixos-vps-old.nix
-        ./nix/apps.nix
-      ];
+      modules = [ ./nix/nixos-vps-old.nix ];
     };
 
     nixosConfigurations.nixos-vps-staging = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
-      modules = [
-        "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
-        ./nix/common.nix
-        ./nix/nixos-vps-staging.nix
-        ./nix/apps.nix
-      ];
+      modules = [ ./nix/nixos-vps-staging.nix ];
     };
 
     nixosConfigurations.nixos-vps-prod = nixpkgs.lib.nixosSystem {
       system = "aarch64-linux"; # Dla maszyn Ampere A1 (ARM) musi być aarch64-linux
       specialArgs = { inherit inputs; }; # Aby udostępnić 'inputs' w modulach
 
-      modules = [
-        "${nixpkgs}/nixos/modules/virtualisation/oci-common.nix"
-        ./nix/common.nix
-        ./nix/nixos-vps-prod.nix
-        ./nix/apps.nix
-      ];
+      modules = [ ./nix/nixos-vps-prod.nix ];
     };
   };
 }

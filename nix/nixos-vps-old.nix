@@ -1,4 +1,9 @@
 { lib, inputs, ... }: {
+  imports = [
+    ./nixos-vps-old-hw.nix
+    ./common.nix
+  ];
+
   networking.hostName = "nixos-vps-old";
 
   boot.loader = {
