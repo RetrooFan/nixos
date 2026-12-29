@@ -132,8 +132,6 @@
     };
   };
 
-  system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
-
   systemd.services.k3s = {
     preStart = ''
       mkdir -p /var/lib/rancher/k3s/server/manifests

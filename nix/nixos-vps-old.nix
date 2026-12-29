@@ -13,4 +13,6 @@
   };
 
   programs.ssh.startAgent = true;
+
+  system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
 }
