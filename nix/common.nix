@@ -64,7 +64,7 @@
   };
 
   fileSystems."/boot".options = [ "fmask=0007" "dmask=0007" ]; # Zabezpieczenie partycji /boot
-  i18n.defaultLocale = "pl_PL.UTF-8";
+  i18n.defaultLocale          = "pl_PL.UTF-8";
 
   nix = {
     registry.latest.flake          = inputs.nixpkgs-unstable;    # Żeby w terminalu było dostępne 'nix search latest <paczka>'
