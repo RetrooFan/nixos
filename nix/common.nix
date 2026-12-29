@@ -1,4 +1,4 @@
-{ lib, inputs, ... }: {
+{ lib, inputs, pkgs, ... }: {
   imports = [ ./apps.nix ];
 
   boot = {
@@ -59,6 +59,8 @@
       export REPO_USER="nixos"
       export REPO_DIR="/etc/nixos"
     '';
+
+    systemPackages = [ (pkgs.writeShellScriptBin "copy-config-to-home" (builtins.readFile ../copy-config-to-home)) ];
   };
 
   fileSystems."/boot".options = [ "fmask=0007" "dmask=0007" ]; # Zabezpieczenie partycji /boot
