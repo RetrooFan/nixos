@@ -7,6 +7,8 @@
   networking.hostName = "nixos-vps-old";
   system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
 
+# --------------------------------------------------------------------------------------------------
+
   boot.loader = {
     efi.canTouchEfiVariables = true;
     systemd-boot.enable = true;
