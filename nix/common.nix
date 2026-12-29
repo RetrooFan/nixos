@@ -12,26 +12,11 @@
     etc = {
       "k3s-manifests/traefik-dashboard-config.yaml".text = builtins.readFile ../traefik-dashboard-config.yaml;
 
-      "scripts/check-for-home-files" = {
-        text = builtins.readFile ../scripts/check-for-home-files;
-        mode = "0555";
-      };
-      "scripts/compare-and-copy-files" = {
-        text = builtins.readFile ../scripts/compare-and-copy-files;
-        mode = "0555";
-      };
-      "scripts/compare-files" = {
-        text = builtins.readFile ../scripts/compare-files;
-        mode = "0555";
-      };
-      "scripts/compare-files-dialog" = {
-        text = builtins.readFile ../scripts/compare-files-dialog;
-        mode = "0555";
-      };
-      "scripts/git-pull" = {
-        text = builtins.readFile ../scripts/git-pull;
-        mode = "0555";
-      };
+      "scripts/check-for-home-files"   = { text = builtins.readFile ../scripts/check-for-home-files;   mode = "0555"; };
+      "scripts/compare-and-copy-files" = { text = builtins.readFile ../scripts/compare-and-copy-files; mode = "0555"; };
+      "scripts/compare-files"          = { text = builtins.readFile ../scripts/compare-files;          mode = "0555"; };
+      "scripts/compare-files-dialog"   = { text = builtins.readFile ../scripts/compare-files-dialog;   mode = "0555"; };
+      "scripts/git-pull"               = { text = builtins.readFile ../scripts/git-pull;               mode = "0555"; };
 
       "sources/set-exit-action".text = builtins.readFile ../sources/set-exit-action;
       "sources/set-histfile".text    = builtins.readFile ../sources/set-histfile;
