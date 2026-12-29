@@ -76,21 +76,17 @@
 
   nixpkgs.overlays = [
     (final: prev: {
-      latest = import inputs.nixpkgs-unstable.outPath {   # Żeby w 'apps.nix' można było używać 'latest.<paczka>'
-        system = final.stdenv.hostPlatform.system;
-      };
+      # Żeby w 'apps.nix' można było używać 'latest.<paczka>'
+      latest      = import inputs.nixpkgs-unstable.outPath { system = final.stdenv.hostPlatform.system; };
 
-      stable = import inputs.nixpkgs.outPath {            # Żeby w 'apps.nix' można było używać 'stable.<paczka>'
-        system = final.stdenv.hostPlatform.system;
-      };
+      # Żeby w 'apps.nix' można było używać 'stable.<paczka>'
+      stable      = import inputs.nixpkgs.outPath          { system = final.stdenv.hostPlatform.system; };
 
-      nixos-26_05 = import inputs.nixpkgs-26_05.outPath { # Żeby w 'apps.nix' można było używać 'nixos-26_05.<paczka>'
-        system = final.stdenv.hostPlatform.system;
-      };
+      # Żeby w 'apps.nix' można było używać 'nixos-26_05.<paczka>'
+      nixos-26_05 = import inputs.nixpkgs-26_05.outPath    { system = final.stdenv.hostPlatform.system; };
 
-      nixos-22_11 = import inputs.nixpkgs-22_11.outPath { # Żeby w 'apps.nix' można było używać 'nixos-22_11.<paczka>'
-        system = final.stdenv.hostPlatform.system;
-      };
+      # Żeby w 'apps.nix' można było używać 'nixos-22_11.<paczka>'
+      nixos-22_11 = import inputs.nixpkgs-22_11.outPath    { system = final.stdenv.hostPlatform.system; };
     })
   ];
 
