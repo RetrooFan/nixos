@@ -5,6 +5,7 @@
   ];
 
   networking.hostName = "nixos-vps-old";
+  system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
 
   boot.loader = {
     efi.canTouchEfiVariables = true;
@@ -16,6 +17,4 @@
     networkmanager.enable = true;
     useDHCP = lib.mkDefault true; # Kluczowe dla chmury: upewnia się, że DHCP zadziała niezależnie od NM
   };
-
-  system.stateVersion = "26.05"; # Startowa wersja systemu, nie wolno usuwać, ani zmieniac!
 }
